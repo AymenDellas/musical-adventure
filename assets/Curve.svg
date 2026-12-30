@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2853 2205" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-89841.900356,-2306.483333)">
+        <g transform="matrix(4.166667,0,0,4.166667,92607.750356,4511.145833)">
+            <path d="M0,-529.119L-642.956,-529.119C-654.47,-529.119 -663.804,-519.785 -663.804,-508.271L-663.804,-20.849C-663.804,-9.334 -654.47,0 -642.956,0L0,0C11.514,0 20.848,-9.334 20.848,-20.849L20.848,-508.271C20.848,-519.785 11.514,-529.119 0,-529.119" style="fill:rgb(0,15,255);fill-rule:nonzero;"/>
+        </g>
+        <g id="text22" transform="matrix(11.640517,0,0,11.640517,90046.003096,1680.198746)">
+            <g transform="matrix(1,0,0,1,44.046013,195.23572)">
+                <text x="0px" y="0px" style="font-family:'SFProDisplay-Regular', 'SF Pro Display';font-size:132.661px;fill:white;">⌘</text>
+            </g>
+        </g>
+    </g>
+</svg>
